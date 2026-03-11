@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8"
+<html lang="pt-br">
+<head>
+    <title>contador</title>
+</head>
+<body>
+    
+    <h1 id="numero">0</h1>
+<!--BOTAO QUE VAI AUMENTANDO O VALOR-->
+    <button onclick="aumentar()">clique aqui</button>
+    <script>
+        
+//VARIAVEL QUE GUARDA O NUMERO
+let contador=0;
+//FUNÇAO CHAMADA QUANDO O BOTAO E CLICAVEL
+function aumentar (){
+
+
+contador++; //ATUALIZAR O VALOR EM 1 
+document.getElementById("numero").innerHTML = contador;//ATUALIZA O NUMERO NA TELA 
+}
+  </script>  
+</body>
+</html>
